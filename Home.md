@@ -73,7 +73,7 @@ If you have a DD-214, rating decision letters, C&P exam results, community care 
 
 **Step 3 — Upload your files**
 
-Click the paperclip icon in the chat and upload your records. Also upload `VA_Claim_Scout_v0.3.md` — this is the file that tells the AI how to analyze your records.
+Click the paperclip icon in the chat and upload your records. ALSO upload `VA_Claim_Scout_v0.3.md` — this is the file that tells the AI how to analyze your records.
 
 **Step 4 — Type this and press Enter**
 
