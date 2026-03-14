@@ -1,5 +1,5 @@
 # How to Use GitHub (For Beginners)
-
+ 
 GitHub is the website where VA Claim Scout lives. You do not need to understand everything about GitHub to use VA Claim Scout — you really only need to know how to find the files and download them.
 
 This page walks you through everything step by step, in plain English, with no assumed technical knowledge.
