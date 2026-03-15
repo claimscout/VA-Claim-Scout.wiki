@@ -20,7 +20,7 @@ One of the first things VA Claim Scout does is classify the evidence in your rec
 Physician-confirmed diagnoses, lab results, imaging reports, C&P exam findings. This is the strongest evidence. If a condition is supported by Tier 1 evidence, it has a solid foundation for a claim.
 
 **Tier 2 — Claimant Assertion**
-Statements in your records that say things like "Veteran reports..." or "Patient states..." These are your own words as recorded by a provider — not a clinical confirmation. They have some value but are not enough on their own. The AI will flag these with a note that a clinical diagnosis is needed.
+Statements in your records that say things like "Veteran reports..." or "Patient states..." These are your own words as recorded by a provider — not a clinical confirmation. They have some value, but are not enough on their own. The AI will flag these with a note that a clinical diagnosis is needed.
 
 **Tier 3 — Lay Testimony**
 Buddy statements, personal statements, and observations from family or fellow service members. These are legally recognized evidence, but they describe what was observed — not a medical diagnosis. They are most powerful when combined with Tier 1 evidence.
@@ -133,7 +133,7 @@ The AI gives you the structure. You fill it with the truth of your own experienc
 
 Ask the AI to explain it. You can say "what does that mean?" or "can you explain the nexus status for my back condition?" or "I don't understand the effective date section." The AI will clarify in plain English.
 
-You can also check the [[Glossary](https://claude.ai/chat/Glossary-of-Terms)](Glossary-of-Terms) for definitions of specific terms.
+You can also check the [[Glossary](https://github.com/claimscout/VA-Claim-Scout/wiki/Glossary-of-Terms)](Glossary-of-Terms) for definitions of specific terms.
 
 ---
 
