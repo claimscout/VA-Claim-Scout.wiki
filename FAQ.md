@@ -18,7 +18,7 @@ That said, you should review the privacy policy of whichever AI platform you use
 
 ## Do I have to use the exact commands?
 
-No. The commands are shortcuts, not requirements. The AI understands plain, everyday English. You can say "what claims am I missing?" instead of typing the exact command, and it will understand. See the [[Home page](https://claude.ai/chat/Home)](Home) for more examples.
+No. The commands are shortcuts, not requirements. The AI understands plain, everyday English. You can say "what claims am I missing?" instead of typing the exact command, and it will understand. See the [[Home]] page for more plain English examples.
 
 ---
 
@@ -52,7 +52,7 @@ VSO help is always free.
 
 Claude (claude.ai) is recommended — it handles long documents well and is strong at medical and legal language. ChatGPT (chatgpt.com) is a good alternative and widely known. Google NotebookLM is completely free and stays tightly tied to your uploaded documents.
 
-See the [[Home page](https://claude.ai/chat/Home)](Home) for a full comparison.
+See the [[Home]] page for a full platform comparison.
 
 ---
 
