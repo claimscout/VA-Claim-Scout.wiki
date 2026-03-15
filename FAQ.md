@@ -64,7 +64,7 @@ No. All of the recommended platforms have free tiers that work with VA Claim Sco
 
 ## The AI said something I don't understand. What do I do?
 
-Just ask it to explain. You can say "what does that mean?" or "can you explain that in plain English?" or "I don't understand what nexus means" — the AI will explain. Check the [[Glossary](https://claude.ai/chat/Glossary-of-Terms)](Glossary-of-Terms) page for plain English definitions of common VA terms.
+Just ask it to explain. You can say "what does that mean?" or "can you explain that in plain English?" or "I don't understand what nexus means" — the AI will explain. Check the [[Glossary of Terms]] page for plain English definitions of common VA terms.
 
 ---
 
