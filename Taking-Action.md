@@ -47,7 +47,7 @@ Unlike VSOs, attorneys can charge fees — but only after a claim is won, and fe
 https://www.va.gov/ogc/apps/accreditation/index.asp
 (Same directory as VSOs — filter by attorney)
 
-Organizations like Berry Law Firm, the National Veterans Legal Services Program, and many state-based legal aid organizations specialize in veterans claims.
+Organizations like the National Veterans Legal Services Program, and many state-based legal aid organizations specialize in veterans claims.
 
 ---
 
