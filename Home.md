@@ -15,10 +15,10 @@ You upload your VA records. You type one sentence. The AI does the rest.
 It will walk you through your records and help you identify:
 
 - Potential new claims you may have missed
-- Secondary conditions connected to the ones you already have rated
+- Secondary conditions connected to ones you already have rated
 - Medications that may be causing side effects that qualify as separate claims
 - Language in your own records that the VA could use to deny or reduce a claim
-- Whether you might qualify for TDIU, which pays at the 100% rate even if your combined rating is lower
+- Whether you might qualify for TDIU — which pays at the 100% rate even if your combined rating is lower
 - Whether you might qualify for Special Monthly Compensation above the 100% rate
 - What to say to your doctor to build stronger evidence
 - How to prepare for a C&P exam
@@ -47,7 +47,7 @@ Here are some examples:
 | "Claim Scout, write an impact statement." | *"I want to explain how my condition affects my life. Can you help?"* |
 | "Claim Scout, draft an outreach message." | *"Can you write an email to my VSO summarizing what we found?"* |
 
-You can also just have a conversation. If something in the report confuses you, ask. If you want to know what a word means, ask. If you want to go back and look at something again, ask. The AI is not going anywhere, and it does not get frustrated.
+You can also just have a conversation. If something in the report confuses you, ask. If you want to know what a word means, ask. If you want to go back and look at something again, ask. The AI is not going anywhere and it does not get frustrated.
 
 **The only rule is: upload your records first, then start talking.**
 
@@ -73,7 +73,7 @@ If you have a DD-214, rating decision letters, C&P exam results, community care 
 
 **Step 3 — Upload your files**
 
-Click the paperclip icon in the chat and upload your records. ALSO upload `VA_Claim_Scout_v0.3.md` — this is the file that tells the AI how to analyze your records.
+Click the paperclip icon in the chat and upload your records. Also upload `VA_Claim_Scout_v0.3.md` — this is the file that tells the AI how to analyze your records.
 
 **Step 4 — Type this and press Enter**
 
